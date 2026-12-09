@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>AI Lab · 素质教育 — 湃瑞微</title>
+<meta name="description" content="Cracknuts AI Lab 素质教育：一体机、EDU-EV、机械臂、BUZII 与 LAI 课程体系，26 门课覆盖 AI 共学到综合实战。">
+<meta name="theme-color" content="#efebe4">
+<link rel="stylesheet" href="assets/vendor/lenis.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+<header class="nav" data-nav-root>
+  <a class="brand" href="index.html" aria-label="北京湃瑞微 首页"><img class="brand__logo" src="assets/img/cracknuts-logo.png" alt="CrackNuts" width="836" height="200"></a>
+  <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">菜单</button>
+  <nav aria-label="主导航"><ul class="nav__links" id="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="edu.html" aria-current="page">AI Lab · 素质教育</a></li>
+      <li><a href="industry.html">AI Lab · 芯片信息安全分析</a></li>
+      <li class="has-sub"><a href="#" role="button" aria-haspopup="true" aria-expanded="false" data-sub-toggle="">车规芯片</a><ul class="sub"><li><a href="bms.html">HVABMS116 · 电池监控</a></li><li><a href="smos.html">ASMOSH80 · 智能高边开关</a></li></ul></li>
+      <li class="has-sub"><a href="#" role="button" aria-haspopup="true" aria-expanded="false" data-sub-toggle="">下载</a><ul class="sub"><li><a href="https://cracknuts.readthedocs.io/zh-cn/stable/" target="_blank" rel="noopener" class="ext">CrackNuts API 文档</a></li><li><a href="https://buzii.cracknuts.cn" target="_blank" rel="noopener" class="ext">BUZII 智能体</a></li></ul></li>
+      <li><a href="about.html">关于与联系</a></li>
+  </ul></nav>
+</header>
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">首页</a> / 01 · AI Lab 素质教育</p>
+    <h1 class="h-hero" data-reveal>用 AI 控制物理世界，<br>培养 AI <span class="serif">素质</span></h1>
+    <p class="lead" data-reveal style="--i:1">先敢用，再会用。Cracknuts AI Lab 以 Python 为统一控制语言、以大语言模型为协作基座，让学习者在 AI 辅助下先控制真实设备、看到真实结果，再通过调试反向理解 GPIO、ADC、通信协议、控制逻辑与工程约束。</p>
+    <div class="btn-row" data-reveal style="--i:2"><a class="btn btn--accent" href="about.html#contact">预约演示</a><a class="btn btn--ghost" href="#courses">查看课程体系</a></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap grid g2" style="align-items:center;gap:clamp(2rem,5vw,5rem)">
+    <img src="assets/img/machine.webp" alt="Cracknuts AI Lab 一体机实拍：亚克力罩、三块控制板、双摄像头与左侧机械臂" width="1800" height="2403" style="border-radius:28px;max-height:80vh;width:auto;justify-self:center" data-reveal>
+    <div style="display:grid;gap:1.4rem">
+      <p class="eyebrow" data-reveal>一体机 · 按需配置的即插即用整机</p>
+      <h2 class="h-sec" data-reveal style="--i:1">不用采购、集成、<br>接线、调试</h2>
+      <p class="lead" data-reveal style="--i:2">根据教学、科研或工程需求选配 S1、F1、O1、G1 单板及数量，整合 Burrow 上位机、EDU-EV 扩展模块、Nuts 实验对象、摄像头与机械臂，完成机箱、供电、网络、接线和软件环境的集成调试。</p>
+      <dl class="spec" data-reveal style="--i:3">
+        <dt>教育参考方案</dt><dd>O1 + EDU-EV + S1，双摄像头，3 轴机械臂，内嵌 15 寸显示器</dd>
+        <dt>参考尺寸</dt><dd>50 × 50 × 65 cm，亚克力罩可向上翻开，正面储物抽屉</dd>
+        <dt>上位机</dt><dd>Burrow 一体化上位机 · Debian</dd>
+        <dt>软件</dt><dd>Squirrel + BUZII（卜子）AI 智能体</dd>
+      </dl>
+      <p class="note" data-reveal style="--i:4">整机规格按具体交付方案确定，能力由所选单板与配套模块共同决定。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>整机里有什么</p>
+      <h2 class="h-sec" data-reveal style="--i:1">AI 能指挥的，<br>都是真实设备</h2>
+    </div>
+    <div class="grid g3">
+      <article class="card" data-reveal><div class="card__media"><img src="assets/img/edu.webp" alt="EDU-EV 教育扩展板" loading="lazy"></div><span class="tag">EDU-EV</span><h3 class="h-card">教育扩展模块</h3><p>LED 灯、LED 屏、步进电机、激光测距、光传感器、摄像头、Linkemaster，以及高边开关与继电器组成的功率矩阵。</p></article>
+      <article class="card" data-reveal style="--i:1"><div class="card__media"><img src="assets/img/o1.webp" alt="Cracker O1 控制器" loading="lazy"></div><span class="tag">Cracker O1</span><h3 class="h-card">通用控制核心</h3><p>UART / SPI / CAN / I2C 带触发，2 路 65M 12bit ADC、1 路 XADC、1 路 DAC，HUB75、树莓派 40-pin、Arduino 接口。</p></article>
+      <article class="card" data-reveal style="--i:2"><div class="card__media"><img src="assets/img/buzii.webp" alt="BUZII 智能体界面" loading="lazy"></div><span class="tag">BUZII 卜子</span><h3 class="h-card">AI 智能体助手</h3><p>可配置 DeepSeek、千问、OpenAI 等大模型，内嵌硬件 Skill：理解任务、生成与修改控制代码、解释数据、排错、写报告。</p></article>
+      <article class="card" data-reveal><div class="card__media"><img src="assets/img/squirrel.webp" alt="Squirrel 软件界面" loading="lazy"></div><span class="tag">Squirrel</span><h3 class="h-card">统一的学习入口</h3><p>基于 Jupyter 的开源 Python 平台，编程、控制、采集、分析、展示一处完成；结合 JupyterHub 支持多用户与任务发布。</p></article>
+      <article class="card" data-reveal style="--i:1"><span class="tag">机械臂</span><h3 class="h-card">串联 3 轴 / SCARA / 六轴</h3><p>结合摄像头、传感器与 AI 控制，开展抓取、分拣、搬运、识别和自动化操作训练。</p><span class="tag">摄像机</span><h3 class="h-card">2 台网络摄像机</h3><p>支撑图像采集、机器视觉、识别及视觉反馈控制实验。</p></article>
+      <article class="card" data-reveal style="--i:2"><span class="tag">Burrow</span><h3 class="h-card">一体化上位机</h3><p>运行 Debian，流畅运行 Squirrel 与 Jupyter；USB、HDMI、键鼠、麦克风、喇叭接入，承担软件运行、设备连接与实验管理。</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>教学理念 · LAI 知识架构</p>
+      <h2 class="h-sec" data-reveal style="--i:1">AI 是学习的<span class="serif">脚手架</span></h2>
+      <p class="lead" data-reveal style="--i:2">先敢用，再会用；先看见结果，再追问为什么；先读懂代码，再独立写代码；先建立工程习惯，再进入复杂项目。</p>
+    </div>
+    <div class="lai">
+      <article class="card" data-reveal><span class="letter">L</span><h3 class="h-card">Learned Body<br>基础内化知识体</h3><p>将母学科核心概念、基本推理模式与常识深度内化至长期记忆，形成无需外部检索即可调用的认知骨架。</p></article>
+      <article class="card" data-reveal style="--i:1"><span class="letter">A</span><h3 class="h-card">Anchor Knowledge<br>锚点知识索引</h3><p>对每个领域只记忆关键定性（"是什么""能做什么"）、典型场景及有效提示词，具体细节通过 AI 实时拉取。</p></article>
+      <article class="card" data-reveal style="--i:2"><span class="letter">I</span><h3 class="h-card">Integrative Meta-Learning<br>整合式元学习</h3><p>在多个领域实践中抽象出通用学习策略（迁移、规划、纠错、反思），并动态调整。</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="stage reel" id="courses" data-reel aria-labelledby="courses-title">
+  <div class="stage__pin">
+    <div class="reel__intro">
+      <p class="eyebrow">课程体系</p>
+      <h2 class="h-sec" id="courses-title">五个层级<br>26 门课</h2>
+      <p class="lead">Level-0 预备 7 门，入门、工程、科研、综合四个阶段 19 门。</p>
+      <p class="reel__count" aria-hidden="true"><span class="reel__now">01</span> / 05 <span class="reel__bar"><span></span></span></p>
+    </div>
+    <ol class="reel__track">
+      <li class="card reel__card"><span class="lv">LEVEL-0 · 0-1 至 0-7</span><h3 class="h-card">AI 共学与编程前导</h3><ul class="list"><li>AI 时代的学习方式与 CracknutsLab 初识</li><li>Squirrel / Jupyter Notebook 入门</li><li>Python 前导：看得懂、改得动、跑得通</li><li>Prompt Engineering</li><li>AI 辅助编程：从复制代码到理解代码</li><li>数据、图像与可视化前导</li><li>第一次 AI + 真实世界</li></ul></li>
+      <li class="card reel__card"><span class="lv">第一阶段 · 课程 1-9</span><h3 class="h-card">软件定义硬件</h3><ul class="list"><li>硬件控制基础、状态机</li><li>通信协议初识</li><li>数据采集与分析</li><li>ADC 与底层采样</li><li>同步采集与触发</li><li>闭环控制、DAC 模拟输出</li><li>AI 参与的硬件决策系统</li></ul></li>
+      <li class="card reel__card"><span class="lv">第二阶段 · 课程 10-14</span><h3 class="h-card">工程与系统应用</h3><ul class="list"><li>摄像机与图像采集基础</li><li>外接 LED 矩阵显示屏</li><li>机械臂控制基础</li><li>图像处理与特征提取</li><li>基础 AI 识别模型训练与推理</li></ul></li>
+      <li class="card reel__card"><span class="lv">第三阶段 · 课程 15-17</span><h3 class="h-card">安全与可靠性</h3><ul class="list"><li>异常通信与系统鲁棒性</li><li>硬件安全基础</li><li>侧信道安全初识</li></ul></li>
+      <li class="card reel__card"><span class="lv">第四阶段 · 课程 18-19</span><h3 class="h-card">AI 综合创新与跨学科</h3><ul class="list"><li>AI 驱动的芯片安全性分析系统设计</li><li>跨领域综合工程实战：工控、生物医学、材料科学、智能机器人</li></ul></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>学生能做什么</p>
+      <h2 class="h-sec" data-reveal style="--i:1">从第一盏灯，<br>到一套完整系统</h2>
+    </div>
+    <div class="grid g4">
+      <article class="card" data-reveal><span class="tag">AI 真实世界控制</span><p>AI 光控灯、智能小夜灯、自动报警盒、AI 像素屏、多模式交通灯</p></article>
+      <article class="card" data-reveal style="--i:1"><span class="tag">AIoT 物联网</span><p>智慧农业环境监测、智慧安防、智能家居联动、RS485/Modbus 采集、LoRa/NB-IoT/4G/5G 扩展</p></article>
+      <article class="card" data-reveal style="--i:2"><span class="tag">智能控制</span><p>温度自动控制、智能交通信号灯、继电器控制、类 PLC 控制、工业执行器远程控制</p></article>
+      <article class="card" data-reveal style="--i:3"><span class="tag">机器视觉与机器人</span><p>图像采集、颜色/形状识别、视觉识别与机械臂抓取、物料识别与分拣</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" data-nav="dark">
+  <div class="wrap grid g2" style="align-items:center;gap:3rem">
+    <div style="display:grid;gap:1.2rem">
+      <p class="eyebrow" data-reveal>政策背景</p>
+      <h2 class="h-sec" data-reveal style="--i:1;white-space:nowrap">人工智能+教育</h2>
+    </div>
+    <div style="display:grid;gap:1.2rem">
+      <p class="lead" data-reveal>教育部等五部门联合印发《“人工智能+教育”行动计划》，推动人工智能与教育深度融合。</p>
+      <p class="lead" data-reveal style="--i:1">AI Lab 适用于人工智能、物联网、电子信息、嵌入式、智能控制、智能制造、网络安全与硬件安全等专业的实训室与实验室建设，形成实验数据、过程记录、项目模板、测试报告和项目展示。</p>
+      <div class="btn-row" data-reveal style="--i:2"><a class="btn btn--accent" href="about.html#contact">咨询建设方案</a><a class="btn btn--ghost" href="industry.html">下一章：芯片信息安全分析</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer" data-nav="dark">
+  <div class="wrap">
+    <p class="eyebrow">从芯片出发 · 让 AI 控制物理世界</p>
+    <p class="footer__brand">北京湃瑞微科技有限公司</p>
+    <div class="footer__grid">
+      <div>
+        <h4>联系我们</h4>
+        <p style="color:#cfcbc3">北京湃瑞微科技有限公司</p>
+        <p style="color:#cfcbc3">邮箱 <a style="color:inherit" href="mailto:wujian@ahcx.cloud">wujian@ahcx.cloud</a></p>
+        <p style="color:#cfcbc3">北京市海淀区五道口华业大厦3区308</p>
+        <p style="margin-top:1.2rem"><a class="btn btn--accent" href="about.html#contact" style="display:inline-flex;color:#fff">预约演示</a></p>
+      </div>
+      <div><h4>Cracknuts AI Lab</h4><a href="edu.html">素质教育</a><a href="edu.html#courses">课程体系</a><a href="industry.html">芯片信息安全分析</a><a href="industry.html#boards">Cracker 单板</a></div>
+      <div><h4>车规芯片</h4><a href="bms.html">HVABMS116 电池监控</a><a href="smos.html">ASMOSH80 智能高边开关</a></div>
+      <div><h4>公司</h4><a href="about.html">关于湃瑞微</a><a href="about.html#contact">合作咨询</a></div>
+    </div>
+    <div class="footer__base"><span>版权所有 © 2024 CrackNuts.</span><a class="footer__icp" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">皖ICP备2024071918号</a></div>
+  </div>
+</footer>
+<script src="assets/i18n/en.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

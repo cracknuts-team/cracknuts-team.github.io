@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>HVABMS116 汽车级电池监控与均衡芯片 — 湃瑞微</title>
+<meta name="description" content="HVABMS116：16 节串联电池监控，±1.5 mV 精度，集成被动均衡，2 Mbps 隔离菊花链，ASIL-D，AEC-Q100。">
+<meta name="theme-color" content="#efebe4">
+<link rel="stylesheet" href="assets/vendor/lenis.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+<header class="nav" data-nav-root>
+  <a class="brand" href="index.html" aria-label="北京湃瑞微 首页"><img class="brand__logo" src="assets/img/cracknuts-logo.png" alt="CrackNuts" width="836" height="200"></a>
+  <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">菜单</button>
+  <nav aria-label="主导航"><ul class="nav__links" id="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="edu.html">AI Lab · 素质教育</a></li>
+      <li><a href="industry.html">AI Lab · 芯片信息安全分析</a></li>
+      <li class="has-sub"><a href="#" role="button" aria-haspopup="true" aria-expanded="false" data-sub-toggle="" aria-current="true">车规芯片</a><ul class="sub"><li><a href="bms.html" aria-current="page">HVABMS116 · 电池监控</a></li><li><a href="smos.html">ASMOSH80 · 智能高边开关</a></li></ul></li>
+      <li class="has-sub"><a href="#" role="button" aria-haspopup="true" aria-expanded="false" data-sub-toggle="">下载</a><ul class="sub"><li><a href="https://cracknuts.readthedocs.io/zh-cn/stable/" target="_blank" rel="noopener" class="ext">CrackNuts API 文档</a></li><li><a href="https://buzii.cracknuts.cn" target="_blank" rel="noopener" class="ext">BUZII 智能体</a></li></ul></li>
+      <li><a href="about.html">关于与联系</a></li>
+  </ul></nav>
+</header>
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">首页</a> / 03 · 芯片 / HVABMS116</p>
+    <p class="eyebrow" data-reveal>汽车级电池监控器与均衡器</p>
+    <h1 class="h-hero" data-reveal style="--i:1">HVABMS116</h1>
+    <p class="lead" data-reveal style="--i:2">面向高压、大容量、串联锂离子电池组的电池管理单元核心芯片。在单颗芯片上实现高精度监测、主动/被动均衡与强大诊断功能的高度集成，简化 BMS 架构设计。</p>
+    <div class="tags" data-reveal style="--i:3"><span class="tag">ASIL-D</span><span class="tag">AEC-Q100</span><span class="tag">16 节串联</span><span class="tag">SPI / UART</span></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap grid g4">
+    <div class="card" data-reveal><span class="big-num">16<small>节</small></span><p>单芯片监控串联电芯数</p></div>
+    <div class="card" data-reveal style="--i:1"><span class="big-num">±1.5<small>mV</small></span><p>电压测量精度（典型工作条件）</p></div>
+    <div class="card" data-reveal style="--i:2"><span class="big-num">2<small>Mbps</small></span><p>容错菊花链，最多 16 颗器件</p></div>
+    <div class="card" data-reveal style="--i:3"><span class="big-num">200+<small>节</small></span><p>菊花链可管理的串联电芯</p></div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>主要功能</p>
+      <h2 class="h-sec" data-reveal style="--i:1">测得准，均得匀，<br>坏了<span class="serif">先</span>知道</h2>
+    </div>
+    <div class="grid g3">
+      <article class="card" data-reveal><span class="tag">高精度监控</span><h3 class="h-card">电压 · 温度 · 电流</h3><ul class="list"><li>最多 16 节串联电池电压，典型精度 ±1.5 mV</li><li>多个外部热敏电阻输入，监控每节电芯或关键位置温度</li><li>通过库仑计或外部 ADC 配合分流电阻测量电流，用于 SOC / SOH 计算</li></ul></article>
+      <article class="card" data-reveal style="--i:1"><span class="tag">电池均衡</span><h3 class="h-card">被动均衡集成，主动均衡可扩展</h3><ul class="list"><li>内部集成被动均衡开关管，无需外部分立 MOSFET</li><li>每节电芯的均衡电流（通常 100–200 mA 量级）与时机可编程</li><li>精准测量数据可作为外部主动均衡电路的控制基准</li></ul></article>
+      <article class="card" data-reveal style="--i:2"><span class="tag">通信</span><h3 class="h-card">隔离菊花链</h3><ul class="list"><li>最多 16 颗 HVABMS116 通过双绞线以 2 Mbps 串联</li><li>菊花链本身具备电气隔离，无需额外隔离器件</li><li>SPI 或 UART 主机接口连接主控 MCU</li></ul></article>
+      <article class="card" data-reveal><span class="tag">安全与诊断</span><h3 class="h-card">满足 ASIL-D</h3><ul class="list"><li>关键参数具备独立冗余测量路径，交叉验证</li><li>上电、运行、休眠期间持续自检逻辑、存储器与通信电路</li><li>过压、欠压、过温、欠温、通信超时、断线实时上报</li></ul></article>
+      <article class="card" data-reveal style="--i:1"><span class="tag">硬件保护</span><h3 class="h-card">MCU 失效也能关断</h3><p>可编程二级硬件保护比较器，即使主控 MCU 失效，也能快速关断系统。</p></article>
+      <article class="card" data-reveal style="--i:2"><span class="tag">低功耗</span><h3 class="h-card">静置时几乎不耗电</h3><p>多种低功耗休眠与待机模式，车辆静置时极大降低系统功耗，减少电池自放电。</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>典型应用</p>
+      <h2 class="h-sec" data-reveal style="--i:1">哪里有串联电池，<br>哪里就需要它</h2>
+    </div>
+    <div class="grid g4">
+      <article class="card" data-reveal><span class="tag">EV / HEV</span><p>动力电池包，精准管理数百节电芯，保障安全、续航与电池寿命。</p></article>
+      <article class="card" data-reveal style="--i:1"><span class="tag">储能系统</span><p>家庭储能、工业储能及电网侧大型储能电站的电池模组管理。</p></article>
+      <article class="card" data-reveal style="--i:2"><span class="tag">UPS</span><p>数据中心、医院等关键设施的备用电池系统管理。</p></article>
+      <article class="card" data-reveal style="--i:3"><span class="tag">高功率设备</span><p>电动工程机械、叉车、AGV 等设备的电池系统。</p></article>
+    </div>
+    <div style="margin-top:3rem"><div class="card future" data-reveal>
+      <div class="future__text">
+        <span class="tag">研发方向 · 下一代</span>
+        <h3 class="h-sec future__title">AI 直控的车规芯片</h3>
+        <p>今天的车规芯片，要经过 MCU 软件和一层层通信协议才能被控制。湃瑞微正在设计面向未来的 AI 直控车规芯片：让 AI 直接读懂芯片状态、直接下达控制决策，减少协议转换环节，让电池管理与负载控制更快、更智能。</p>
+      </div>
+      <div class="future__flow" aria-label="现在与未来的控制路径对比">
+        <p class="future__row"><span class="future__lbl">现在</span><span class="node">AI</span><i></i><span class="node">MCU 软件</span><i></i><span class="node">SPI / UART 协议</span><i></i><span class="node">芯片</span></p>
+        <p class="future__row is-next"><span class="future__lbl">未来</span><span class="node">AI</span><i class="direct"></i><span class="node">AI 直控芯片</span></p>
+      </div>
+    </div></div>
+    <div class="btn-row" style="margin-top:3rem" data-reveal><a class="btn btn--accent" href="about.html#contact">索取数据手册与样片</a><a class="btn btn--ghost" href="smos.html">另一颗：ASMOSH80</a></div>
+  </div>
+</section>
+</main>
+<footer class="footer" data-nav="dark">
+  <div class="wrap">
+    <p class="eyebrow">从芯片出发 · 让 AI 控制物理世界</p>
+    <p class="footer__brand">北京湃瑞微科技有限公司</p>
+    <div class="footer__grid">
+      <div>
+        <h4>联系我们</h4>
+        <p style="color:#cfcbc3">北京湃瑞微科技有限公司</p>
+        <p style="color:#cfcbc3">邮箱 <a style="color:inherit" href="mailto:wujian@ahcx.cloud">wujian@ahcx.cloud</a></p>
+        <p style="color:#cfcbc3">北京市海淀区五道口华业大厦3区308</p>
+        <p style="margin-top:1.2rem"><a class="btn btn--accent" href="about.html#contact" style="display:inline-flex;color:#fff">预约演示</a></p>
+      </div>
+      <div><h4>Cracknuts AI Lab</h4><a href="edu.html">素质教育</a><a href="edu.html#courses">课程体系</a><a href="industry.html">芯片信息安全分析</a><a href="industry.html#boards">Cracker 单板</a></div>
+      <div><h4>车规芯片</h4><a href="bms.html">HVABMS116 电池监控</a><a href="smos.html">ASMOSH80 智能高边开关</a></div>
+      <div><h4>公司</h4><a href="about.html">关于湃瑞微</a><a href="about.html#contact">合作咨询</a></div>
+    </div>
+    <div class="footer__base"><span>版权所有 © 2024 CrackNuts.</span><a class="footer__icp" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">皖ICP备2024071918号</a></div>
+  </div>
+</footer>
+<script src="assets/i18n/en.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

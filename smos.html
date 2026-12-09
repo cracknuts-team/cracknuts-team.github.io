@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>ASMOSH80 双通道智能高边功率开关 — 湃瑞微</title>
+<meta name="description" content="ASMOSH80：双通道智能高边开关，毫欧级导通电阻，过载、短路、过温保护，开路诊断与比例电流检测，AEC-Q100。">
+<meta name="theme-color" content="#efebe4">
+<link rel="stylesheet" href="assets/vendor/lenis.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+<header class="nav" data-nav-root>
+  <a class="brand" href="index.html" aria-label="北京湃瑞微 首页"><img class="brand__logo" src="assets/img/cracknuts-logo.png" alt="CrackNuts" width="836" height="200"></a>
+  <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">菜单</button>
+  <nav aria-label="主导航"><ul class="nav__links" id="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="edu.html">AI Lab · 素质教育</a></li>
+      <li><a href="industry.html">AI Lab · 芯片信息安全分析</a></li>
+      <li class="has-sub"><a href="#" role="button" aria-haspopup="true" aria-expanded="false" data-sub-toggle="" aria-current="true">车规芯片</a><ul class="sub"><li><a href="bms.html">HVABMS116 · 电池监控</a></li><li><a href="smos.html" aria-current="page">ASMOSH80 · 智能高边开关</a></li></ul></li>
+      <li class="has-sub"><a href="#" role="button" aria-haspopup="true" aria-expanded="false" data-sub-toggle="">下载</a><ul class="sub"><li><a href="https://cracknuts.readthedocs.io/zh-cn/stable/" target="_blank" rel="noopener" class="ext">CrackNuts API 文档</a></li><li><a href="https://buzii.cracknuts.cn" target="_blank" rel="noopener" class="ext">BUZII 智能体</a></li></ul></li>
+      <li><a href="about.html">关于与联系</a></li>
+  </ul></nav>
+</header>
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">首页</a> / 03 · 芯片 / ASMOSH80</p>
+    <p class="eyebrow" data-reveal>双通道智能高边功率开关</p>
+    <h1 class="h-hero" data-reveal style="--i:1">ASMOSH80</h1>
+    <p class="lead" data-reveal style="--i:2">"智能保险丝"与"电子继电器"：用一颗集成的半导体芯片取代传统机械继电器、保险丝与分立电路，实现负载的开关、保护和诊断。专为阻性、感性和容性负载设计。</p>
+    <div class="tags" data-reveal style="--i:3"><span class="tag">AEC-Q100</span><span class="tag">双通道</span><span class="tag">高边开关</span><span class="tag">3.3V / 5V CMOS 输入</span></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap grid g3">
+    <article class="card" data-reveal><span class="tag">双通道</span><h3 class="h-card">一颗芯片两路独立开关</h3><p>两个独立的开关通道集成在同一封装，节省空间与成本。</p></article>
+    <article class="card" data-reveal style="--i:1"><span class="tag">高边</span><h3 class="h-card">负载直接接地</h3><p>开关位于电源 Vbb 与负载之间，负载另一端直接接地，布线更方便，避免对地短路时电流失控。</p></article>
+    <article class="card" data-reveal style="--i:2"><span class="tag">低 RDS(on)</span><h3 class="h-card">毫欧级导通电阻</h3><p>导通时自身功率损耗与压降很小，效率高、发热低。</p></article>
+  </div>
+</section>
+
+<section class="section" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>保护与诊断</p>
+      <h2 class="h-sec" data-reveal style="--i:1">出了问题，<br>它先<span class="serif">处理</span>，再报告</h2>
+    </div>
+    <div class="grid g3">
+      <article class="card" data-reveal><span class="tag">过载与短路</span><p>电流超过设定限流值时迅速进入恒流模式或关闭，保护开关和负载。</p></article>
+      <article class="card" data-reveal style="--i:1"><span class="tag">过温</span><p>结温超过安全阈值自动关闭，温度下降后自动恢复。</p></article>
+      <article class="card" data-reveal style="--i:2"><span class="tag">负载开路</span><p>诊断负载线缆断开或灯泡烧毁等故障。</p></article>
+      <article class="card" data-reveal><span class="tag">对地 / 对电源短路</span><p>能够承受输出端对地或对电源的意外短路。</p></article>
+      <article class="card" data-reveal style="--i:1"><span class="tag">过压 / 欠压锁定</span><p>电源电压异常时禁止开关动作，确保逻辑正常。</p></article>
+      <article class="card" data-reveal style="--i:2"><span class="tag">状态反馈</span><p>开漏状态引脚上报过载、过热、开路；比例电流检测引脚实时反映负载电流，实现更精确的功率管理。</p></article>
+    </div>
+    <p class="note" style="margin-top:2rem" data-reveal>控制简单：输入引脚兼容 3.3V / 5V CMOS，可由 MCU GPIO 直接控制，无需电平转换；关闭状态下待机电流极低，满足汽车静态电流要求。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>典型应用</p>
+      <h2 class="h-sec" data-reveal style="--i:1">车身域与工业控制</h2>
+    </div>
+    <div class="grid g4">
+      <article class="card" data-reveal><span class="tag">照明控制</span><p>前大灯（近光、远光）、日行灯、雾灯、尾灯、刹车灯、车内照明。</p></article>
+      <article class="card" data-reveal style="--i:1"><span class="tag">电机驱动</span><p>车窗升降、天窗、雨刮器、门锁、座椅调节。</p></article>
+      <article class="card" data-reveal style="--i:2"><span class="tag">加热器</span><p>后窗除雾、座椅加热、方向盘加热。</p></article>
+      <article class="card" data-reveal style="--i:3"><span class="tag">智能配电与工业</span><p>保险丝盒或区域控制器中驱动小功率负载；工厂电磁阀、小型电机、指示灯、加热棒的精准电流控制。</p></article>
+    </div>
+    <div style="margin-top:3rem"><div class="card future" data-reveal>
+      <div class="future__text">
+        <span class="tag">研发方向 · 下一代</span>
+        <h3 class="h-sec future__title">AI 直控的车规芯片</h3>
+        <p>今天的车规芯片，要经过 MCU 软件和一层层通信协议才能被控制。湃瑞微正在设计面向未来的 AI 直控车规芯片：让 AI 直接读懂芯片状态、直接下达控制决策，减少协议转换环节，让电池管理与负载控制更快、更智能。</p>
+      </div>
+      <div class="future__flow" aria-label="现在与未来的控制路径对比">
+        <p class="future__row"><span class="future__lbl">现在</span><span class="node">AI</span><i></i><span class="node">MCU 软件</span><i></i><span class="node">SPI / UART 协议</span><i></i><span class="node">芯片</span></p>
+        <p class="future__row is-next"><span class="future__lbl">未来</span><span class="node">AI</span><i class="direct"></i><span class="node">AI 直控芯片</span></p>
+      </div>
+    </div></div>
+    <div class="btn-row" style="margin-top:3rem" data-reveal><a class="btn btn--accent" href="about.html#contact">索取数据手册与样片</a><a class="btn btn--ghost" href="bms.html">另一颗：HVABMS116</a></div>
+  </div>
+</section>
+</main>
+<footer class="footer" data-nav="dark">
+  <div class="wrap">
+    <p class="eyebrow">从芯片出发 · 让 AI 控制物理世界</p>
+    <p class="footer__brand">北京湃瑞微科技有限公司</p>
+    <div class="footer__grid">
+      <div>
+        <h4>联系我们</h4>
+        <p style="color:#cfcbc3">北京湃瑞微科技有限公司</p>
+        <p style="color:#cfcbc3">邮箱 <a style="color:inherit" href="mailto:wujian@ahcx.cloud">wujian@ahcx.cloud</a></p>
+        <p style="color:#cfcbc3">北京市海淀区五道口华业大厦3区308</p>
+        <p style="margin-top:1.2rem"><a class="btn btn--accent" href="about.html#contact" style="display:inline-flex;color:#fff">预约演示</a></p>
+      </div>
+      <div><h4>Cracknuts AI Lab</h4><a href="edu.html">素质教育</a><a href="edu.html#courses">课程体系</a><a href="industry.html">芯片信息安全分析</a><a href="industry.html#boards">Cracker 单板</a></div>
+      <div><h4>车规芯片</h4><a href="bms.html">HVABMS116 电池监控</a><a href="smos.html">ASMOSH80 智能高边开关</a></div>
+      <div><h4>公司</h4><a href="about.html">关于湃瑞微</a><a href="about.html#contact">合作咨询</a></div>
+    </div>
+    <div class="footer__base"><span>版权所有 © 2024 CrackNuts.</span><a class="footer__icp" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">皖ICP备2024071918号</a></div>
+  </div>
+</footer>
+<script src="assets/i18n/en.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

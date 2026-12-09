@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>AI Lab · 芯片信息安全分析 — 湃瑞微</title>
+<meta name="description" content="芯片侧信道分析平台：Cracker S1 功耗/电磁采集、F1 FPGA 侧信道、G1 故障注入，Squirrel 与 AI 完成泄漏分析。">
+<meta name="theme-color" content="#efebe4">
+<link rel="stylesheet" href="assets/vendor/lenis.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+<header class="nav" data-nav-root>
+  <a class="brand" href="index.html" aria-label="北京湃瑞微 首页"><img class="brand__logo" src="assets/img/cracknuts-logo.png" alt="CrackNuts" width="836" height="200"></a>
+  <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">菜单</button>
+  <nav aria-label="主导航"><ul class="nav__links" id="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="edu.html">AI Lab · 素质教育</a></li>
+      <li><a href="industry.html" aria-current="page">AI Lab · 芯片信息安全分析</a></li>
+      <li class="has-sub"><a href="#" role="button" aria-haspopup="true" aria-expanded="false" data-sub-toggle="">车规芯片</a><ul class="sub"><li><a href="bms.html">HVABMS116 · 电池监控</a></li><li><a href="smos.html">ASMOSH80 · 智能高边开关</a></li></ul></li>
+      <li class="has-sub"><a href="#" role="button" aria-haspopup="true" aria-expanded="false" data-sub-toggle="">下载</a><ul class="sub"><li><a href="https://cracknuts.readthedocs.io/zh-cn/stable/" target="_blank" rel="noopener" class="ext">CrackNuts API 文档</a></li><li><a href="https://buzii.cracknuts.cn" target="_blank" rel="noopener" class="ext">BUZII 智能体</a></li></ul></li>
+      <li><a href="about.html">关于与联系</a></li>
+  </ul></nav>
+</header>
+<main>
+<div class="dark" data-nav="dark">
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">首页</a> / 02 · AI Lab 芯片信息安全分析</p>
+    <h1 class="h-hero" data-reveal>芯片在运算时，<br>会泄露它的<span class="serif">秘密</span></h1>
+    <p class="lead" data-reveal style="--i:1">芯片执行加密运算时，功耗与电磁辐射会随处理的数据而变化，这就是侧信道。Cracknuts AI Lab 精确触发、同步采集这些信号，再用 Squirrel 与 AI 完成泄漏分析，评估芯片抵抗侧信道攻击与故障注入的能力。</p>
+    <div class="tags" data-reveal style="--i:2"><span class="tag">Python-First</span><span class="tag">实验室级精度，桌面级价格</span><span class="tag">全栈一体化工作流</span><span class="tag">侧信道分析</span></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="grid g4">
+      <article class="card" data-reveal><span class="tag">功耗分析</span><h3 class="h-card">1Ω 电阻采样</h3><p>目标板功耗变化经 1Ω 采样电阻进入 ADC，捕捉加密运算中与数据相关的能量差异。</p></article>
+      <article class="card" data-reveal style="--i:1"><span class="tag">电磁分析</span><h3 class="h-card">外接电磁探头</h3><p>A 通道接入电磁探头等微弱模拟信号，固定增益、可调增益与滤波前端调理。</p></article>
+      <article class="card" data-reveal style="--i:2"><span class="tag">故障注入</span><h3 class="h-card">电压 / 时钟毛刺</h3><p>可编程注入电压毛刺、时钟抖动与信号干扰，测试芯片的鲁棒性与安全功能。</p></article>
+      <article class="card" data-reveal style="--i:3"><span class="tag">精准同步</span><h3 class="h-card">ns 级触发</h3><p>通信协议、GPIO、电平、复位与电源触发，采样时钟相位可调，与目标时钟同步采样。</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="boards" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>侧信道分析硬件</p>
+      <h2 class="h-sec" data-reveal style="--i:1">三块单板，<br>覆盖三种分析方向</h2>
+      <p class="lead" data-reveal style="--i:2">S1 面向嵌入式芯片的功耗/电磁侧信道采集，F1 面向 FPGA 靶板的侧信道采集与目标控制，G1 面向故障注入。可单独选购，也可集成进一体机。</p>
+    </div>
+
+    <article class="card split" id="s1" style="margin-bottom:1.25rem" data-reveal>
+      <div class="card__media" style="aspect-ratio:auto;background:#f4f1e6"><img src="assets/img/s1.webp" alt="Cracker S1" loading="lazy"></div>
+      <div style="display:grid;gap:1rem">
+        <span class="tag" style="justify-self:start">Cracker S1 · 嵌入式侧信道</span>
+        <h3 class="h-sec" style="font-size:clamp(1.8rem,3vw,2.6rem)">面向嵌入式安全研究的专用采集设备</h3>
+        <dl class="spec">
+          <dt>采集</dt><dd>双通道 12 位 ADC，最高 65 MSPS，每通道 128M Samples；A 通道接外部电磁探头，B 通道固定经 1Ω 电阻采集目标功耗</dd>
+          <dt>靶板电源</dt><dd>2.0–4.0V 可配置，最大 0.5A，支持使能与关断</dd>
+          <dt>触发</dt><dd>Nut GP1、A/B 通道、通信协议、Nut 复位与电源；上升沿 / 下降沿 / 任意边沿；TRIG 输出同步外部示波器</dd>
+          <dt>接口</dt><dd>Nuts Socket（电源、CLK、RSTN、GP1~GP8，GP4~GP7 可复用 JTAG/SWD），UART / SPI / I2C，CANL/CANH</dd>
+          <dt>通信供电</dt><dd>千兆 RJ45，Mini USB 调试串口；PoE 或 12V DC（二选一）</dd>
+        </dl>
+      </div>
+    </article>
+
+    <div class="grid g2">
+      <article class="card" id="f1" data-reveal><div class="card__media"><img src="assets/img/f1.webp" alt="Cracker F1" loading="lazy"></div><span class="tag">Cracker F1 · FPGA 侧信道</span><h3 class="h-card">FPGA 靶板的采集与控制</h3>
+        <dl class="spec"><dt>采集</dt><dd>双通道 12 位，最高 125 MSPS</dd><dt>靶板</dt><dd>NutF SODIMM：多路电源、JTAG、QSPI、复位、配置状态</dd><dt>电源</dt><dd>VINT 0.8–1.2V / 4A，VDDR 1.0–2.0V / 4A 等多路可配</dd><dt>触发</dt><dd>GPIO、CHA/CHB、UART、PROG_B、INIT_B、DONE</dd></dl></article>
+      <article class="card" id="g1" data-reveal style="--i:1"><div class="card__media"><img src="assets/img/g1.webp" alt="Cracker G1" loading="lazy"></div><span class="tag">Cracker G1 · 故障注入</span><h3 class="h-card">注入异常，测试鲁棒性</h3>
+        <dl class="spec"><dt>注入</dt><dd>可编辑电源、时钟，1 路可编辑任意波形输出</dd><dt>采集</dt><dd>2 路 12bit ADC，65 / 48 / 24 / 12 / 8 MHz，可与 Nut 时钟同步</dd><dt>触发</dt><dd>Nut GPIO、协议末字节、电平触发</dd><dt>覆盖</dt><dd>已支持上百款芯片的安全测试</dd></dl></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid g2" style="gap:1.25rem">
+    <article class="card" id="nuts" data-reveal><div class="card__media"><img src="assets/img/nuts.webp" alt="Nuts 靶板" loading="lazy"></div><span class="tag">Nuts</span><h3 class="h-card">可插拔的被测芯片</h3><p>通过 SODIMM 直接插入 Cracker：支持 STM32 全系列、ESP 全系列，以及 FPGA 和多种特种芯片，可定制。</p></article>
+    <article class="card" data-reveal style="--i:1"><div class="card__media"><img src="assets/img/squirrel.webp" alt="Squirrel 侧信道分析界面" loading="lazy"></div><span class="tag">Squirrel</span><h3 class="h-card">侧信道分析一体化平台</h3><p>硬件安全采集工具库与侧信道算法库；结合 AI MCP 连接 AI 与真实硬件；网络控制、单对多控制，可扩展为私有云平台。</p></article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal>典型应用场景</p>
+      <h2 class="h-sec" data-reveal style="--i:1">谁需要<br>侧信道分析</h2>
+    </div>
+    <div class="grid g3">
+      <article class="card" data-reveal><span class="tag">芯片设计与验证</span><ul class="list"><li>芯片设计阶段 FPGA 原型的侧信道观测</li><li>各类密码 IP 核的 FPGA 原型侧信道实验</li><li>配置、启动与比特流加载过程观测</li></ul></article>
+      <article class="card" data-reveal style="--i:1"><span class="tag">嵌入式安全研究</span><ul class="list"><li>MCU 加密实现的功耗 / 电磁泄漏评估</li><li>STM32、ESP 等常见芯片的对比实验</li><li>防护对策的有效性验证</li></ul></article>
+      <article class="card" data-reveal style="--i:2"><span class="tag">安全测试评估</span><ul class="list"><li>芯片鲁棒性与故障注入测试</li><li>硬件安全测试评估与报告</li><li>重复自动化实验，结果可复现</li></ul></article>
+      <article class="card" data-reveal><span class="tag">高校与科研</span><ul class="list"><li>网络安全、硬件安全专业实验教学</li><li>侧信道与故障注入课题研究</li><li>竞赛训练与科研成果产出</li></ul></article>
+      <article class="card" data-reveal style="--i:1"><span class="tag">AI + 侧信道</span><ul class="list"><li>深度学习侧信道建模与攻击研究</li><li>AI 辅助泄漏定位与数据分析</li><li>BUZII 辅助生成采集与分析脚本</li></ul></article>
+      <article class="card" data-reveal style="--i:2"><span class="tag">采集与分析能力</span><ul class="list"><li>长时程连续记录，自动管理存储</li><li>数字滤波、频谱分析、特征提取</li><li>网络控制、单对多控制，可扩展私有云</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap">
+    <h2 class="h-sec" data-reveal>为你的安全实验室<br>配一套方案</h2>
+    <div class="btn-row" data-reveal style="--i:1"><a class="btn btn--accent" href="about.html#contact">咨询配置</a><a class="btn btn--ghost" href="bms.html">下一章：湃瑞微芯片</a></div>
+  </div>
+</section>
+</div>
+</main>
+<footer class="footer" data-nav="dark">
+  <div class="wrap">
+    <p class="eyebrow">从芯片出发 · 让 AI 控制物理世界</p>
+    <p class="footer__brand">北京湃瑞微科技有限公司</p>
+    <div class="footer__grid">
+      <div>
+        <h4>联系我们</h4>
+        <p style="color:#cfcbc3">北京湃瑞微科技有限公司</p>
+        <p style="color:#cfcbc3">邮箱 <a style="color:inherit" href="mailto:wujian@ahcx.cloud">wujian@ahcx.cloud</a></p>
+        <p style="color:#cfcbc3">北京市海淀区五道口华业大厦3区308</p>
+        <p style="margin-top:1.2rem"><a class="btn btn--accent" href="about.html#contact" style="display:inline-flex;color:#fff">预约演示</a></p>
+      </div>
+      <div><h4>Cracknuts AI Lab</h4><a href="edu.html">素质教育</a><a href="edu.html#courses">课程体系</a><a href="industry.html">芯片信息安全分析</a><a href="industry.html#boards">Cracker 单板</a></div>
+      <div><h4>车规芯片</h4><a href="bms.html">HVABMS116 电池监控</a><a href="smos.html">ASMOSH80 智能高边开关</a></div>
+      <div><h4>公司</h4><a href="about.html">关于湃瑞微</a><a href="about.html#contact">合作咨询</a></div>
+    </div>
+    <div class="footer__base"><span>版权所有 © 2024 CrackNuts.</span><a class="footer__icp" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">皖ICP备2024071918号</a></div>
+  </div>
+</footer>
+<script src="assets/i18n/en.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
